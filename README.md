@@ -44,7 +44,7 @@ Dans beaucoup de petites structures de microfinance, les clients, les prêts et 
 
 ## 5. Schéma de la base
 
-![Diagramme ER](docs/diagramme_er.png)
+Diagramme ER
 
 Tables : `agence`, `agent`, `client`, `produit_credit`, `pret`, `echeancier`, `remboursement`, `compte`, `transaction_compte`, `audit_log`.
 
@@ -52,7 +52,7 @@ Tous les montants sont stockés en **entiers (FCFA)**, car le FCFA n'a pas de ce
 
 ## 6. Dashboard
 
-![Dashboard Power BI](docs/dashboard.png)
+Dashboard Power BI
 
 ## 7. Résultats de la simulation
 
