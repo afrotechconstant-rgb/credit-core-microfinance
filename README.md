@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/logo.png" alt="Credit Core Microfinance" width="420">
+  <img src="logo.png" alt="Credit Core Microfinance" width="420">
 </p>
 
 # Credit Core : base de données SQL et analyse du risque de crédit pour une microfinance
