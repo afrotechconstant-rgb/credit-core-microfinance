@@ -44,7 +44,7 @@ Dans beaucoup de petites structures de microfinance, les clients, les prêts et 
 
 ## 5. Schéma de la base
 
-Diagramme ER
+![Diagramme ER](diagramme_er.png)
 
 Tables : `agence`, `agent`, `client`, `produit_credit`, `pret`, `echeancier`, `remboursement`, `compte`, `transaction_compte`, `audit_log`.
 
@@ -52,7 +52,7 @@ Tous les montants sont stockés en **entiers (FCFA)**, car le FCFA n'a pas de ce
 
 ## 6. Dashboard
 
-Dashboard Power BI
+![Dashboard Power BI](dashboard.png)
 
 ## 7. Résultats de la simulation
 
@@ -96,7 +96,7 @@ FROM pret
 GROUP BY mois;
 ```
 
-Les 13 questions métier complètes se trouvent dans [`src/05_analyses.sql`](src/05_analyses.sql).
+Les 13 questions métier complètes se trouvent dans [`05_analyses.sql`](05_analyses.sql).
 
 ## 9. Technologies
 
@@ -111,8 +111,8 @@ Les 13 questions métier complètes se trouvent dans [`src/05_analyses.sql`](src
 **Prérequis** : Python 3 installé.
 
 ```bash
-git clone https://github.com/VOTRE-NOM/credit-core-microfinance.git
-cd credit-core-microfinance/src
+git clone https://github.com/afrotechconstant-rgb/credit-core-microfinance.git
+cd credit-core-microfinance
 python 02_generer_donnees.py
 ```
 
@@ -120,23 +120,24 @@ Le script crée le fichier `microfinance.db` : il exécute le schéma, génère 
 
 > ⚠️ Relancer le script recrée les tables de `microfinance.db`.
 
-Pour voir les règles métier fonctionner, exécute les blocs de [`src/06_demo_triggers.sql`](src/06_demo_triggers.sql).
+Pour voir les règles métier fonctionner, exécute les blocs de [`06_demo_triggers.sql`](06_demo_triggers.sql).
 
 ## 11. Structure du dépôt
 
 ```
 credit-core-microfinance/
 ├── README.md
-├── src/
-│   ├── 01_schema.sql
-│   ├── 02_generer_donnees.py
-│   ├── 03_vues.sql
-│   ├── 04_triggers_et_maintenance.sql
-│   ├── 05_analyses.sql
-│   └── 06_demo_triggers.sql
-├── docs/            logo, diagramme ER, capture du dashboard
-├── dashboard/       fichier Power BI
-└── presentation/    présentation du projet
+├── logo.png
+├── 01_schema.sql                    tables, contraintes, index
+├── 02_generer_donnees.py            génération des données fictives
+├── 03_vues.sql                      vues d'analyse (KPI, PAR, score)
+├── 04_triggers_et_maintenance.sql   règles métier automatiques
+├── 05_analyses.sql                  13 questions métier
+├── 06_demo_triggers.sql             démonstration des triggers
+├── Credit_core.pbix                 dashboard Power BI
+├── Credit_Core_Presentation.pptx    présentation du projet
+├── diagramme_er.png
+└── dashboard.png
 ```
 
 ## 12. Limites et perspectives
@@ -148,7 +149,7 @@ credit-core-microfinance/
 
 ## Auteur
 
-**Djamba Constant Foksounat** : Étudiant en Data Science, fondateur de Djamba Group
+**Djamba Constant Foksouna** : Étudiant en Data Science, fondateur de Djamba Group
 Abidjan, Côte d'Ivoire
 
 🔗 LinkedIn : [constant-djamba-foksouna](https://www.linkedin.com/in/constant-djamba-foksouna-4ba079392)
